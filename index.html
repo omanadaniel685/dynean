@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel L. Omaña - Portfolio</title>
+
+<style>
+    body {
+        font-family: Roboto Slab;
+        margin: 0;
+        padding: 0;
+        background-color: #f6fff6;
+        color: #0d3b23;
+
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 20px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+    background-color: #e7ffe7;
+    border-bottom: 4px solid #b8e6b8;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #0d3b23;
+    }
+
+    h1 {
+        margin: 0;
+        color: #0d3b23;
+    }
+
+    section {
+        padding: 30px;
+    }
+
+    .portfolio {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .btn {
+        background-color: #2e8b57;
+        color: white;
+        padding: 15px;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 100%;
+    }
+
+    .btn:hover {
+        background-color: #246b43;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background-color: #e7ffe7;
+        margin-top: 20px;
+    }
+
+    .socials img {
+        width: 40px;
+        margin: 0 10px;
+        cursor: pointer;
+        
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- HEADER -->
+<header>
+    <img src="myphoto.jpg" alt="My Photo">
+    <div>
+        <h1>Daniel L. Omaña</h1>
+        <p>19 yrs old • College Student</p>
+        <p>Graphic Designer</p>
+        <p>Taguig City</p>
+    </div>
+</header>
+
+<!-- INTRODUCTION -->
+<section>
+    <h2>About me</h2>
+    <p>
+        Hi! I’m Daniel, a graphic designer who specializes in creating clean, modern, and impactful visual content. I design PowerPoint presentations, posters, brochures, multimedia outputs, and other graphic materials tailor-made for academic, business, and personal needs.
+    </p>
+
+    <p>
+The purpose of this profile page is to give people easy access to my information, services, and contact details—especially those who need quick, reliable, and well-designed outputs. I primarily cater to students who need help with school projects, presentations, or design ideas, as well as teachers who want high-quality, ready-to-use instructional materials. I also offer virtual assistance for anyone who needs support with tasks or creative work.
+    </p>
+
+    <p>
+You may browse through my portfolio below to see the credibility and quality of my past projects. Feel free to reach out through my social media links or email if you’d like to collaborate, request a design, or discuss how I can help you with your needs.
+    </p>
+</section>
+
+<!-- PORTFOLIO -->
+<section>
+    <h2>My Portfolio</h2>
+    <div class="portfolio">
+
+        <!-- PPT -->
+        <button class="btn" onclick="window.open('https://drive.google.com/drive/folders/1EqXpDKBAQQUbQLRisTdcXZhDwApY6B-z')">
+            PPT Presentations
+        </button>
+
+        <!-- VIDEO -->
+        <button class="btn" onclick="window.open('https://drive.google.com/drive/folders/1ieH2mZIyS5uQdptPvttJ6arod8k_IN7i?fbclid=IwY2xjawOZTWFleHRuA2FlbQIxMABicmlkETFvTmlwTzZkQlVCeURPbXBhc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqBo7MR6bJ2F3V698iPvI0WzTQCffn_R26lvL_zjict8owyLPdZ1ZqvrETRc_aem_RywhQQjs_SKWkIi-DS3gtw')">
+            Video Presentations
+        </button>
+
+        <!-- BROCHURE -->
+        <button class="btn" onclick="window.open('https://drive.google.com/drive/folders/1IZwWC8Yfe7flxy-yUeDynr5RnTHH0ve5')">
+            Brochures
+        </button>
+
+        <!-- POSTER -->
+        <button class="btn" onclick="window.open('https://drive.google.com/drive/folders/1OdkQuis_K7owMqG0_7vrO-YPLI3YN_AW')">
+            Posters
+        </button>
+
+    </div>
+</section>
+
+<!-- SOCIALS -->
+<footer>
+   
+    <p>Socials:</p>
+    <div class="socials">
+
+        <!-- FACEBOOK -->
+        <a href="https://web.facebook.com/dan.dan.is.so.hehe" target="_blank">
+            <img src="facebook.png" alt="Facebook">
+        </a>
+
+        <!-- MESSENGER -->
+        <a href="https://m.me/dan.dan.is.so.hehe" target="_blank">
+            <img src="messenger.png" alt="Messenger">
+        </a>
+
+        <!-- GMAIL -->
+        <a href="mailto:daniel.lanyog2@gmail.com" target="_blank">
+            <img src="gmail.png" alt="Gmail">
+        </a>
+
+        <!-- TIKTOK -->
+        <a href="https://www.tiktok.com/@daniellanyog" target="_blank">
+            <img src="tiktok.png" alt="Tiktok">
+        </a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
